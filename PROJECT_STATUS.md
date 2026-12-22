@@ -5,6 +5,7 @@
 - strona główna to koperty na wypłatę, z zapisem w przeglądarce i wydrukiem,
 - nowe: `/do-pobrania/` (3 karty PDF), `/narzedzia/cel-oszczedzania/`, `/narzedzia/poduszka-finansowa/`, poradniki o budżecie, metodzie kopertowej i zasadzie 50/30/20,
 - usunięte: świadczenia, długi, dla firm, kredyty, rankingi, kalkulator komorniczy, kalkulator premii, kalendarz świadczeń, sesje banków i kalkulator czasu przelewu (godziny były w większości niezweryfikowane),
+- `/budzet-domowy-arkusz/`: darmowy arkusz z sześcioma kopertami (`do-pobrania/szesc-kopert.xlsx`) i zapowiedź pełnej, płatnej wersji; płatnego pliku ani linku do niego nie trzymamy w repozytorium,
 - linki partnerskie tylko na `/konta-bankowe/`,
 - przekierowania w `_redirects`, reszta usuniętych adresów zwraca stronę 404,
 - nowy wygląd, własne fonty, nowe logo.
