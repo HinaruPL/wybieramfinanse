@@ -12,3 +12,7 @@ AGENTS.md
 PROJECT_STATUS.md
 README.md
 wrangler.jsonc
+*.md
+package.json
+tools
+tools/**

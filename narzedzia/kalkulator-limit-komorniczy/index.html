@@ -62,14 +62,14 @@
         <div class="section-heading">
           <p class="eyebrow">Kalkulator</p>
           <h2>Policz orientacyjny limit</h2>
-          <p>Wpisz pensję netto i wybierz typ sprawy. Pole z kwotą wolną możesz zostawić puste, jeśli chcesz zobaczyć prosty wynik poglądowy.</p>
+          <p>Wpisz pensję netto i wybierz typ sprawy. Jeśli zostawisz puste pole z kwotą wolną, kalkulator przyjmie kwotę dla pełnego etatu przy płacy minimalnej.</p>
         </div>
         <form id="limit-form" class="tool-form">
           <div class="tool-grid">
             <article class="tool-panel">
               <h3>Dane podstawowe</h3>
               <label>Pensja netto <input id="net-income" type="number" min="0" step="0.01" placeholder="np. 5000"></label>
-              <label>Kwota wolna / zabezpieczenie <input id="protected-amount" type="number" min="0" step="0.01" placeholder="0"></label>
+              <label>Kwota wolna / zabezpieczenie <input id="protected-amount" type="number" min="0" step="0.01" placeholder="puste = pełny etat"></label>
               <label>Rodzaj długu
                 <select id="debt-type">
                   <option value="other">Zwykły dług</option>
@@ -82,7 +82,7 @@
               <label>Źródło dochodu
                 <select id="income-type">
                   <option value="employment">Umowa o pracę</option>
-                  <option value="other">Inny dochód</option>
+                  <option value="other">Zlecenie (jedyny dochód)</option>
                 </select>
               </label>
               <p class="tool-warning">To kalkulator poglądowy. Przy egzekucji zawsze sprawdzaj pismo i aktualne przepisy.</p>
@@ -164,7 +164,7 @@
         <p>W takiej sytuacji dłużnik musi złożyć pisemny wniosek do komornika o zastosowanie przepisów Kodeksu pracy dotyczących kwoty wolnej i limitu 50%. Do wniosku należy dołączyć kopię umowy oraz wyciąg z konta potwierdzający regularne wpływy.</p>
 
         <h3>Potrącenia z emerytur i rent (ZUS)</h3>
-        <p>Świadczenia emerytalno-rentowe wypłacane przez ZUS również podlegają ochronie prawnej. Komornik nie dokonuje potrącenia bezpośrednio, lecz za pośrednictwem ZUS. Limity potrąceń wynoszą odpowiednio: 25% emerytury brutto dla długów niealimentacyjnych oraz 60% dla alimentacyjnych. Obowiązuje też kwota wolna od potrąceń, która w przypadku emerytur wynosi 75% kwoty najniższej emerytury (dla długów zwykłych) lub 50% najniższej emerytury (dla alimentów).</p>
+        <p>Świadczenia emerytalno-rentowe wypłacane przez ZUS również podlegają ochronie prawnej. Komornik nie dokonuje potrącenia bezpośrednio, lecz za pośrednictwem ZUS. Limity potrąceń wynoszą odpowiednio: 25% emerytury brutto dla długów niealimentacyjnych oraz 60% dla alimentacyjnych. Obowiązuje też kwota wolna od potrąceń. Do końca lutego 2027 roku to 1401,57 zł przy zwykłych długach i 849,42 zł przy alimentach.</p>
       </div>
     </section>
 
@@ -192,14 +192,16 @@
     limitForm.addEventListener('submit', function (event) {
       event.preventDefault();
       const netIncome = Math.max(0, Number(document.getElementById('net-income').value || 0));
-      const protectedAmount = Math.max(0, Number(document.getElementById('protected-amount').value || 0));
+      const protectedInput = document.getElementById('protected-amount').value.trim();
       const debtType = document.getElementById('debt-type').value;
       const incomeType = document.getElementById('income-type').value;
 
-      let rate = debtType === 'alimony' ? 0.6 : 0.5;
-      if (incomeType === 'other') {
-        rate = debtType === 'alimony' ? 0.5 : 0.4;
-      }
+      // Kwota wolna: minimalne wynagrodzenie netto, pełny etat, z kwotą zmniejszającą podatek, bez PPK.
+      const minimumNet = new Date().getFullYear() >= 2027 ? 3703.93 : 3605.85;
+      const isAlimony = debtType === 'alimony';
+      const rate = isAlimony ? 0.6 : 0.5;
+      // Przy alimentach kwota wolna nie obowiązuje.
+      const protectedAmount = isAlimony ? 0 : (protectedInput === '' ? minimumNet : Math.max(0, Number(protectedInput) || 0));
 
       const baseDeduction = netIncome * rate;
       const safeAmount = Math.max(0, netIncome - protectedAmount);
@@ -208,9 +210,13 @@
 
       deductionEl.textContent = formatPLN(deduction);
       remainingEl.textContent = formatPLN(remaining);
-      noteEl.textContent = debtType === 'alimony'
-        ? 'To tylko wynik poglądowy dla spraw alimentacyjnych.'
-        : 'To tylko wynik poglądowy dla zwykłych długów.';
+      let note = isAlimony
+        ? 'Przy alimentach komornik może zająć do 60% pensji netto. Kwota wolna nie obowiązuje.'
+        : 'Przyjęta kwota wolna: ' + formatPLN(protectedAmount) + '. Przy części etatu jest proporcjonalnie niższa.';
+      if (incomeType === 'other') {
+        note += ' Zlecenie jest tak chronione tylko wtedy, gdy to stałe i jedyne źródło utrzymania. W innym razie komornik może zająć nawet całość.';
+      }
+      noteEl.textContent = note;
       statusEl.textContent = 'Wynik orientacyjny';
       resultBox.hidden = false;
     });

@@ -418,3 +418,18 @@ Aktualizacja sprintu z 14.06.2026:
 - zaktualizowano ranking kont firmowych,
 - ranking kredytów gotówkowych dostał logo Aliora, bez zmiany kolejności ze względu na ostrożną ocenę kosztów,
 - uruchomiono `npm run check:encoding`.
+
+## Przegląd i naprawa strony - 22.12.2026
+
+- usunięto z rankingu kredytów wewnętrzną stawkę prowizji („Model CPS"),
+- naprawiono 3 martwe linki w `/rankingi/`,
+- Google Analytics ładuje się na wszystkich stronach dopiero po zgodzie (7 stron ładowało go od razu i nie miało bannera cookies),
+- tabele na telefonie przewijają się w swoim bloku, a nie razem z całą stroną,
+- poprawiono surowe znaczniki `**` i wzory LaTeX widoczne w tekstach,
+- ujednolicono menu na wszystkich stronach,
+- zaktualizowano kwoty: płaca minimalna i kwota wolna od zajęcia, działalność nierejestrowana (limit kwartalny), zasiłek stały, okresowy i celowy, dodatek pielęgnacyjny, renty netto,
+- kalkulator komorniczy sam przyjmuje kwotę wolną i nie stosuje jej przy alimentach; w styczniu przechodzi na kwotę na 2027 rok,
+- pliki robocze `.md`, `package.json` i `tools` nie są już publikowane,
+- dopisano świadczenie uzupełniające do `sitemap.xml`.
+
+Do zrobienia: oferty w rankingach pochodzą z czerwca 2026 i wymagają sprawdzenia.

@@ -1250,3 +1250,11 @@ body.cookie-banner-open {
     min-width: 0;
   }
 }
+
+/* Szerokie tabele w artykułach przewijają się w swoim bloku, a nie cała strona */
+.table-scroll,
+.table-wrapper,
+.table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
