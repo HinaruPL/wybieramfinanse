@@ -1,328 +1,236 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Jaki to bank po numerze konta? Sprawdź bank po rachunku | Wybieram Finanse</title>
-  <meta name="description" content="Sprawdź bank po numerze konta NRB lub IBAN PL. Narzędzie działa lokalnie, rozpoznaje bank po numerze rozliczeniowym i nie pokazuje właściciela rachunku." />
-  <link rel="canonical" href="https://wybieramfinanse.pl/narzedzia/jaki-to-bank/" />
-  <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/assets/articles/article-images.css" />
+  <meta name="description" content="Sprawdź bank po numerze konta NRB lub IBAN PL. Narzędzie działa lokalnie, rozpoznaje bank po numerze rozliczeniowym i nie pokazuje właściciela rachunku.">
+  <link rel="canonical" href="https://wybieramfinanse.pl/narzedzia/jaki-to-bank/">
+  <meta property="og:url" content="https://wybieramfinanse.pl/narzedzia/jaki-to-bank/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wybieram Finanse">
+  <meta property="og:title" content="Jaki to bank po numerze konta? Sprawdź bank po rachunku | Wybieram Finanse">
+  <meta property="og:description" content="Sprawdź bank po numerze konta NRB lub IBAN PL. Narzędzie działa lokalnie, rozpoznaje bank po numerze rozliczeniowym i nie pokazuje właściciela rachunku.">
+  <meta property="og:image" content="https://wybieramfinanse.pl/assets/brand/og-koperty.png">
+  <meta property="og:image:alt" content="Rozdziel wypłatę na koperty. Wybieram Finanse">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Jaki to bank po numerze konta?" />
-  <meta property="og:description" content="Wpisz numer rachunku i sprawdź, jaki bank można rozpoznać po numerze konta. Numer jest analizowany lokalnie w przeglądarce." />
-  <meta property="og:url" content="https://wybieramfinanse.pl/narzedzia/jaki-to-bank/" />
-  <meta property="og:site_name" content="Wybieram Finanse" />
-  <meta property="og:image" content="https://wybieramfinanse.pl/assets/articles/jaki-to-bank-v3.svg" />
-  <meta property="og:image:alt" content="Ilustracja wyszukiwania banku po numerze konta z kartą i lupą" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://wybieramfinanse.pl/assets/articles/jaki-to-bank-v3.svg" />
-  <meta name="twitter:title" content="Jaki to bank po numerze konta?" />
-  <meta name="twitter:description" content="Sprawdź bank po numerze rachunku NRB lub IBAN PL. Bez zapisywania numeru i bez wysyłania go na serwer." />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7645481846348914"
-     crossorigin="anonymous"></script>
+  <link rel="preload" href="/assets/fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7645481846348914" crossorigin="anonymous"></script>
 </head>
 <body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="site-logo"><img src="/assets/brand/logo.svg" alt="Wybieram Finanse"></a>
-      <nav class="main-nav">
-        <a href="/rankingi/">Rankingi</a>
-        <a href="/dla-firm/">Dla firm</a>
-        <a href="/swiadczenia/">Świadczenia</a>
-        <a href="/narzedzia/">Narzędzia</a>
+      <a href="/" class="site-name"><svg viewBox="0 0 38 30" aria-hidden="true"><rect x="7" y="1" width="24" height="16" rx="2" fill="#d99a2b"/><rect x="1" y="9" width="36" height="20" rx="3" fill="#17694f"/><path d="M1 12a3 3 0 0 1 3-3h30a3 3 0 0 1 3 3L19 22z" fill="#0f3a30"/></svg>Wybieram Finanse</a>
+      <nav class="main-nav" aria-label="Główne menu">
+        <a href="/narzedzia/" aria-current="true">Kalkulatory</a>
+        <a href="/do-pobrania/">Do druku</a>
         <a href="/poradniki/">Poradniki</a>
-        <a href="/o-nas/">O nas</a>
+        <a href="/o-nas/">O stronie</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <nav class="breadcrumbs">
-      <div class="container">
-        <ol>
-          <li><a href="/">Strona główna</a></li>
-          <li><a href="/narzedzia/">Narzędzia</a></li>
-          <li>Jaki to bank?</li>
-        </ol>
-      </div>
-    </nav>
-
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Sprawdzarka rachunku</p>
-          <h1>Jaki to bank po numerze konta?</h1>
-          <p class="hero-text">Wpisz numer konta w formacie NRB albo IBAN PL. Narzędzie spróbuje rozpoznać bank na podstawie numeru rozliczeniowego rachunku.</p>
-          <div class="hero-actions">
-            <a href="#sprawdz-bank" class="btn primary">Sprawdź bank</a>
-            <a href="/narzedzia/kiedy-przelew/" class="btn secondary">Kiedy dojdzie przelew?</a>
-          </div>
-        </div>
-        <div class="hero-card">
-          <h2>Ważne</h2>
-          <p>Narzędzie nie pokazuje właściciela rachunku, salda ani historii transakcji. Pomaga jedynie rozpoznać bank lub instytucję po numerze konta.</p>
-        </div>
-      </div>
-    </section>
-    <section class="article-hero-image">
-      <img src="/assets/articles/jaki-to-bank-v3.svg" alt="Ilustracja wyszukiwania banku po numerze konta z kartą i lupą" loading="eager">
-    </section>
-<section id="sprawdz-bank" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Numer rachunku</p>
-          <h2>Sprawdź bank po numerze rachunku</h2>
-          <p>Wpisz pełny numer konta. Możesz użyć spacji albo myślników, narzędzie samo je pominie. Numer jest analizowany lokalnie w Twojej przeglądarce.</p>
-        </div>
-
-        <div class="tool-grid">
-          <article class="tool-panel">
-            <h3>Wpisz numer konta</h3>
-            <form id="bank-lookup-form" class="tool-form">
-              <label>
+<main id="tresc">
+<nav class="breadcrumbs">
+<div class="container">
+<ol>
+<li><a href="/">Strona główna</a></li>
+<li><a href="/narzedzia/">Kalkulatory</a></li>
+<li>Jaki to bank?</li>
+</ol>
+</div>
+</nav>
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<h1>Jaki to bank po numerze konta?</h1>
+<p class="hero-text">Wpisz numer konta w formacie NRB albo IBAN PL. Narzędzie spróbuje rozpoznać bank na podstawie numeru rozliczeniowego rachunku.</p><p class="tool-note">Narzędzie nie pokazuje właściciela rachunku, salda ani historii transakcji. Pomaga jedynie rozpoznać bank lub instytucję po numerze konta.</p>
+<div class="hero-actions">
+<a class="btn primary" href="#sprawdz-bank">Sprawdź bank</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="sprawdz-bank">
+<div class="container">
+<div class="section-heading">
+<h2>Sprawdź bank po numerze rachunku</h2>
+<p>Wpisz pełny numer konta. Możesz użyć spacji albo myślników, narzędzie samo je pominie. Numer jest analizowany lokalnie w Twojej przeglądarce.</p>
+</div>
+<div class="tool-grid">
+<article class="tool-panel">
+<h3>Wpisz numer konta</h3>
+<form class="tool-form" id="bank-lookup-form">
+<label>
                 Numer konta
-                <input id="account-number" type="text" inputmode="text" autocomplete="off" placeholder="np. PL00 0000 0000 0000 0000 0000 0000" required>
-              </label>
-              <p class="privacy-note">Numer konta jest sprawdzany lokalnie w Twojej przeglądarce. Nie zapisujemy go i nie wysyłamy na serwer.</p>
-              <button class="btn primary" type="submit">Sprawdź bank</button>
-            </form>
-          </article>
+                <input autocomplete="off" id="account-number" inputmode="text" placeholder="np. PL00 0000 0000 0000 0000 0000 0000" required="" type="text"/>
+</label>
+<p class="privacy-note">Numer konta jest sprawdzany lokalnie w Twojej przeglądarce. Nie zapisujemy go i nie wysyłamy na serwer.</p>
+<button class="btn primary" type="submit">Sprawdź bank</button>
+</form>
+</article>
+<section aria-live="polite" class="transfer-result" hidden="" id="bank-lookup-result">
+<div class="result-header">
+<div>
+<h2>Rozpoznanie banku</h2>
+</div>
+<span class="status-badge status-unknown" id="lookup-status">Do sprawdzenia</span>
+</div>
+<dl class="result-list">
+<div><dt>Rozpoznany bank</dt><dd id="lookup-bank">-</dd></div>
+<div><dt>Prefiks banku</dt><dd id="lookup-prefix">-</dd></div>
+<div><dt>Numer rozliczeniowy</dt><dd id="lookup-clearing">-</dd></div>
+<div><dt>Status</dt><dd id="lookup-status-text">-</dd></div>
+</dl>
+<p class="result-description" id="lookup-message"></p>
+<p class="tool-warning">Rozpoznanie banku nie potwierdza właściciela konta, aktywności rachunku ani bezpieczeństwa transakcji. Przy dużej kwocie potwierdź numer rachunku niezależnym kanałem.</p>
+</section>
+</div>
+</div>
+</section>
+<section class="section section-light">
+<div class="container">
+<div class="section-heading">
+<h2>Jak rozpoznać bank po numerze konta?</h2>
+</div>
+<div class="cards-grid">
+<article class="card"><h3>NRB ma 26 cyfr</h3><p>Polski numer rachunku bankowego składa się z 26 cyfr. IBAN dla Polski zaczyna się od liter PL, a potem zawiera te same 26 cyfr.</p></article>
+<article class="card"><h3>Numer rozliczeniowy</h3><p>Po dwóch cyfrach kontrolnych znajduje się numer rozliczeniowy. Pierwsze cyfry tego numeru pozwalają rozpoznać bank.</p></article>
+<article class="card"><h3>Tylko bank</h3><p>Narzędzie korzysta z tej informacji, ale nie pokazuje właściciela rachunku. Po numerze konta nie sprawdzisz danych osoby.</p></article>
+</div>
+<div class="wide-card">
+<div>
+<h3>Przykład</h3>
+<p>W zapisie testowym „PL XX 1140 XXXX XXXX XXXX XXXX XXXX” prefiks 1140 jest kojarzony z mBankiem.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-heading">
+<h2>Czego nie sprawdzisz po numerze konta?</h2>
+</div>
+<div class="cards-grid">
+<article class="card"><h3>Danych właściciela</h3><p>Nie sprawdzisz imienia, nazwiska ani adresu właściciela rachunku.</p></article>
+<article class="card"><h3>Stanu rachunku</h3><p>Nie sprawdzisz salda, historii transakcji ani tego, czy konto jest aktywne.</p></article>
+<article class="card"><h3>Pewności przelewu</h3><p>Poprawny numer i rozpoznany bank nie oznaczają, że przelew na pewno dotrze.</p></article>
+</div>
+</div>
+</section>
+<section class="section section-light">
+<div class="container">
+<div class="section-heading">
+<h2>Co możesz sprawdzić?</h2>
+</div>
+<div class="cards-grid">
+<article class="card"><h3>Format numeru</h3><p>Czy numer wygląda jak polski NRB albo IBAN PL.</p></article>
+<article class="card"><h3>Suma kontrolna</h3><p>Czy suma kontrolna numeru rachunku jest poprawna.</p></article>
+<article class="card"><h3>Bank lub instytucja</h3><p>Jaki bank albo instytucję można rozpoznać po prefiksie.</p></article>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-heading">
+<h2>Na co uważać przed wysłaniem przelewu?</h2>
+<p>Rozpoznany bank może być pomocną wskazówką, ale nie zastępuje weryfikacji odbiorcy. To szczególnie ważne przy fakturach, zaliczkach, kaucjach i większych kwotach.</p>
+</div>
+<ul>
+<li>sprawdź, czy numer rachunku zgadza się z fakturą, umową albo panelem klienta,</li>
+<li>uważaj na nagłą zmianę numeru konta w mailu od stałego kontrahenta,</li>
+<li>przy dużej kwocie potwierdź rachunek innym kanałem, na przykład telefonicznie,</li>
+<li>nie traktuj poprawnej sumy kontrolnej jako potwierdzenia, że konto istnieje i należy do właściwej osoby,</li>
+<li>jeżeli coś wygląda podejrzanie, nie wysyłaj pieniędzy przed wyjaśnieniem sprawy.</li>
+</ul>
+</div>
+</section>
+<section class="section section-light">
+<div class="container">
+<div class="section-heading">
+<h2>Popularne banki w bazie</h2>
+<p>Lista pokazuje przykłady prefiksów. Baza może wymagać okresowej ręcznej aktualizacji.</p>
+</div>
+<div class="table-wrap">
+<table class="ranking-table tool-table">
+<thead>
+<tr>
+<th>Bank</th>
+<th>Identyfikator banku</th>
 
-          <section id="bank-lookup-result" class="transfer-result" hidden aria-live="polite">
-            <div class="result-header">
-              <div>
-                <p class="eyebrow">Wynik</p>
-                <h2>Rozpoznanie banku</h2>
-              </div>
-              <span id="lookup-status" class="status-badge status-unknown">Do sprawdzenia</span>
-            </div>
-            <dl class="result-list">
-              <div><dt>Rozpoznany bank</dt><dd id="lookup-bank">-</dd></div>
-              <div><dt>Prefiks banku</dt><dd id="lookup-prefix">-</dd></div>
-              <div><dt>Numer rozliczeniowy</dt><dd id="lookup-clearing">-</dd></div>
-              <div><dt>Status</dt><dd id="lookup-status-text">-</dd></div>
-            </dl>
-            <p id="lookup-message" class="result-description"></p>
-            <p class="tool-warning">Rozpoznanie banku nie potwierdza właściciela konta, aktywności rachunku ani bezpieczeństwa transakcji. Przy dużej kwocie potwierdź numer rachunku niezależnym kanałem.</p>
-            <div id="lookup-transfer-link" class="hero-actions" hidden>
-              <a href="/narzedzia/kiedy-przelew/" class="btn primary">Sprawdź kiedy dojdzie przelew</a>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+</tr>
+</thead>
+<tbody id="popular-prefixes-body">
+<tr><td data-label="Bank"><strong>PKO BP / Inteligo</strong></td><td data-label="Identyfikator banku">1020</td></tr>
+<tr><td data-label="Bank"><strong>Citi Handlowy</strong></td><td data-label="Identyfikator banku">1030</td></tr>
+<tr><td data-label="Bank"><strong>ING Bank Śląski</strong></td><td data-label="Identyfikator banku">1050</td></tr>
+<tr><td data-label="Bank"><strong>Santander Bank Polska / Erste</strong></td><td data-label="Identyfikator banku">1090</td></tr>
+<tr><td data-label="Bank"><strong>mBank</strong></td><td data-label="Identyfikator banku">1140</td></tr>
+<tr><td data-label="Bank"><strong>Bank Millennium</strong></td><td data-label="Identyfikator banku">1160</td></tr>
+<tr><td data-label="Bank"><strong>Bank Pekao</strong></td><td data-label="Identyfikator banku">1240</td></tr>
+<tr><td data-label="Bank"><strong>Bank Pocztowy</strong></td><td data-label="Identyfikator banku">1320</td></tr>
+<tr><td data-label="Bank"><strong>BOŚ Bank</strong></td><td data-label="Identyfikator banku">1540</td></tr>
+<tr><td data-label="Bank"><strong>SGB Bank</strong></td><td data-label="Identyfikator banku">1610</td></tr>
+<tr><td data-label="Bank"><strong>Plus Bank</strong></td><td data-label="Identyfikator banku">1680</td></tr>
+<tr><td data-label="Bank"><strong>Nest Bank</strong></td><td data-label="Identyfikator banku">1870</td></tr>
+<tr><td data-label="Bank"><strong>Bank BPS</strong></td><td data-label="Identyfikator banku">1930</td></tr>
+<tr><td data-label="Bank"><strong>Credit Agricole</strong></td><td data-label="Identyfikator banku">1940</td></tr>
+<tr><td data-label="Bank"><strong>BNP Paribas</strong></td><td data-label="Identyfikator banku">2030</td></tr>
+<tr><td data-label="Bank"><strong>Toyota Bank</strong></td><td data-label="Identyfikator banku">2160</td></tr>
+<tr><td data-label="Bank"><strong>Alior Bank</strong></td><td data-label="Identyfikator banku">2490</td></tr>
+<tr><td data-label="Bank"><strong>Volkswagen Bank</strong></td><td data-label="Identyfikator banku">2770</td></tr>
+<tr><td data-label="Bank"><strong>Bank Nowy</strong></td><td data-label="Identyfikator banku">2870</td></tr>
+<tr><td data-label="Bank"><strong>VeloBank</strong></td><td data-label="Identyfikator banku">2930</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="section section-light">
+<div class="container">
+<div class="section-heading">
+<h2>Najczęstsze pytania</h2>
+</div>
+<div class="faq-list">
+<details><summary>Czy można sprawdzić bank po numerze konta?</summary><p>Tak. W polskim numerze rachunku znajduje się numer rozliczeniowy, który pomaga rozpoznać bank albo instytucję.</p></details>
+<details><summary>Czy można sprawdzić właściciela konta po numerze rachunku?</summary><p>Nie. Po numerze konta nie pokazujemy właściciela rachunku. Narzędzie służy tylko do rozpoznania banku.</p></details>
+<details><summary>Czy numer konta jest zapisywany?</summary><p>Nie. Numer konta jest sprawdzany lokalnie w przeglądarce i nie jest wysyłany na serwer.</p></details>
+<details><summary>Czy narzędzie działa dla numerów IBAN?</summary><p>Tak, jeśli jest to polski IBAN zaczynający się od PL i zawierający 26 cyfr numeru NRB.</p></details>
+<details><summary>Czy narzędzie działa dla zagranicznych kont?</summary><p>Nie. Narzędzie skupia się na polskich numerach rachunków NRB i IBAN PL.</p></details>
+<details><summary>Co to jest NRB?</summary><p>NRB to polski numer rachunku bankowego składający się z 26 cyfr.</p></details>
+<details><summary>Co to jest IBAN?</summary><p>IBAN to międzynarodowy format numeru rachunku. Polski IBAN zaczyna się od PL.</p></details>
+<details><summary>Co oznacza numer rozliczeniowy banku?</summary><p>To część numeru rachunku, która pomaga wskazać bank lub instytucję prowadzącą rachunek.</p></details>
+<details><summary>Czy poprawny numer konta oznacza, że konto istnieje?</summary><p>Nie. Poprawna suma kontrolna oznacza tylko, że numer ma poprawną strukturę. Nie potwierdza istnienia rachunku.</p></details>
+<details><summary>Czy mogę sprawdzić, kiedy dojdzie przelew?</summary><p>Nie. Narzędzie rozpoznaje tylko bank. Godziny przelewów sprawdź na stronach obu banków.</p></details>
+<details><summary>Dlaczego bank nie został rozpoznany?</summary><p>Prefiksu może nie być jeszcze w naszej bazie albo numer może należeć do instytucji, której nie obsługujemy.</p></details>
+<details><summary>Czy Revolut i ZEN da się rozpoznać po numerze konta?</summary><p>Czasem rachunek może wskazywać instytucję obsługującą płatność, ale wynik trzeba traktować ostrożnie. Fintechy nie zawsze działają jak klasyczny bank.</p></details>
+<details><summary>Czy rozpoznanie banku oznacza bezpieczny przelew?</summary><p>Nie. Rozpoznanie banku jest tylko informacją techniczną. Nie potwierdza właściciela rachunku, uczciwości odbiorcy ani tego, że przelew na pewno dotrze.</p></details>
+</div>
+</div>
+</section>
+<section class="section"><div class="container"><div class="section-heading"><h2>Zobacz też</h2></div><ul class="rows">
+<li><a href="/"><strong>Koperty na wypłatę</strong><span>Rozdziel wypłatę na sześć kopert i zobacz, ile zostaje.</span></a></li>
+<li><a href="/narzedzia/kalkulator-budzetu-domowego/"><strong>Kalkulator budżetu domowego</strong><span>Wpisz dochody i wydatki z całego miesiąca, dostaniesz podział na kategorie.</span></a></li>
+<li><a href="/narzedzia/cel-oszczedzania/"><strong>Ile odkładać na cel</strong><span>Podaj kwotę i termin, policzę ratę miesięczną i tygodniową.</span></a></li>
+<li><a href="/narzedzia/poduszka-finansowa/"><strong>Poduszka finansowa</strong><span>Ile pieniędzy na czarną godzinę i kiedy je uzbierasz.</span></a></li>
+</ul></div></section></main>
 
-    <section class="section section-light">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Wyjaśnienie</p>
-          <h2>Jak rozpoznać bank po numerze konta?</h2>
-        </div>
-        <div class="cards-grid">
-          <article class="card"><h3>NRB ma 26 cyfr</h3><p>Polski numer rachunku bankowego składa się z 26 cyfr. IBAN dla Polski zaczyna się od liter PL, a potem zawiera te same 26 cyfr.</p></article>
-          <article class="card"><h3>Numer rozliczeniowy</h3><p>Po dwóch cyfrach kontrolnych znajduje się numer rozliczeniowy. Pierwsze cyfry tego numeru pozwalają rozpoznać bank.</p></article>
-          <article class="card"><h3>Tylko bank</h3><p>Narzędzie korzysta z tej informacji, ale nie pokazuje właściciela rachunku. Po numerze konta nie sprawdzisz danych osoby.</p></article>
-        </div>
-        <div class="wide-card">
-          <div>
-            <h3>Przykład</h3>
-            <p>W zapisie testowym „PL XX 1140 XXXX XXXX XXXX XXXX XXXX” prefiks 1140 jest kojarzony z mBankiem.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Zakres</p>
-          <h2>Czego nie sprawdzisz po numerze konta?</h2>
-        </div>
-        <div class="cards-grid">
-          <article class="card"><h3>Danych właściciela</h3><p>Nie sprawdzisz imienia, nazwiska ani adresu właściciela rachunku.</p></article>
-          <article class="card"><h3>Stanu rachunku</h3><p>Nie sprawdzisz salda, historii transakcji ani tego, czy konto jest aktywne.</p></article>
-          <article class="card"><h3>Pewności przelewu</h3><p>Poprawny numer i rozpoznany bank nie oznaczają, że przelew na pewno dotrze.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Możliwości</p>
-          <h2>Co możesz sprawdzić?</h2>
-        </div>
-        <div class="cards-grid">
-          <article class="card"><h3>Format numeru</h3><p>Czy numer wygląda jak polski NRB albo IBAN PL.</p></article>
-          <article class="card"><h3>Suma kontrolna</h3><p>Czy suma kontrolna numeru rachunku jest poprawna.</p></article>
-          <article class="card"><h3>Bank lub instytucja</h3><p>Jaki bank albo instytucję można rozpoznać po prefiksie.</p></article>
-          <article class="card"><h3>Kalkulator przelewów</h3><p>Czy rozpoznany bank jest obsługiwany w narzędziu „Kiedy dojdzie przelew?”.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Bezpieczeństwo</p>
-          <h2>Na co uważać przed wysłaniem przelewu?</h2>
-          <p>Rozpoznany bank może być pomocną wskazówką, ale nie zastępuje weryfikacji odbiorcy. To szczególnie ważne przy fakturach, zaliczkach, kaucjach i większych kwotach.</p>
-        </div>
-        <ul>
-          <li>sprawdź, czy numer rachunku zgadza się z fakturą, umową albo panelem klienta,</li>
-          <li>uważaj na nagłą zmianę numeru konta w mailu od stałego kontrahenta,</li>
-          <li>przy dużej kwocie potwierdź rachunek innym kanałem, na przykład telefonicznie,</li>
-          <li>nie traktuj poprawnej sumy kontrolnej jako potwierdzenia, że konto istnieje i należy do właściwej osoby,</li>
-          <li>jeżeli coś wygląda podejrzanie, nie wysyłaj pieniędzy przed wyjaśnieniem sprawy.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-light">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Powiązane narzędzia</p>
-          <h2>Co dalej?</h2>
-        </div>
-        <div class="cards-grid">
-          <article class="card">
-            <h3>Kiedy dojdzie przelew?</h3>
-            <p>Sprawdź orientacyjnie, kiedy może dojść przelew między bankami.</p>
-            <a href="/narzedzia/kiedy-przelew/" class="card-link">Otwórz narzędzie →</a>
-          </article>
-          <article class="card">
-            <h3>Sesje Elixir banków</h3>
-            <p>Zobacz tabelę sesji wychodzących i przychodzących banków.</p>
-            <a href="/narzedzia/sesje-elixir/" class="card-link">Zobacz tabelę →</a>
-          </article>
-          <article class="card">
-            <h3>Jak sprawdzić bank po numerze konta?</h3>
-            <p>Przeczytaj poradnik o NRB, IBAN PL i numerze rozliczeniowym.</p>
-            <a href="/poradniki/jak-sprawdzic-bank-po-numerze-konta/" class="card-link">Czytaj dalej →</a>
-          </article>
-          <article class="card">
-            <h3>Dlaczego przelew nie doszedł?</h3>
-            <p>Sprawdź najczęstsze przyczyny opóźnień i zwrotów przelewów.</p>
-            <a href="/poradniki/dlaczego-przelew-nie-doszedl/" class="card-link">Czytaj dalej →</a>
-          </article>
-          <article class="card">
-            <h3>Konta osobiste</h3>
-            <p>Porównaj konta do codziennych płatności i przelewów.</p>
-            <a href="/rankingi/konta-osobiste/" class="card-link">Zobacz ranking →</a>
-          </article>
-          <article class="card">
-            <h3>Konta firmowe</h3>
-            <p>Sprawdź konta dla JDG, freelancerów i małych firm.</p>
-            <a href="/rankingi/konta-firmowe/" class="card-link">Zobacz ranking →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Baza prefiksów</p>
-          <h2>Popularne banki w bazie</h2>
-          <p>Lista pokazuje przykłady prefiksów. Baza może wymagać okresowej ręcznej aktualizacji.</p>
-        </div>
-        <div class="table-wrap">
-          <table class="ranking-table tool-table">
-            <thead>
-              <tr>
-                <th>Bank</th>
-                <th>Identyfikator banku</th>
-                <th>Uwagi</th>
-              </tr>
-            </thead>
-            <tbody id="popular-prefixes-body">
-              <tr><td data-label="Bank"><strong>PKO BP / Inteligo</strong></td><td data-label="Identyfikator banku">1020</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Citi Handlowy</strong></td><td data-label="Identyfikator banku">1030</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>ING Bank Śląski</strong></td><td data-label="Identyfikator banku">1050</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Santander Bank Polska / Erste</strong></td><td data-label="Identyfikator banku">1090</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>mBank</strong></td><td data-label="Identyfikator banku">1140</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Bank Millennium</strong></td><td data-label="Identyfikator banku">1160</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Bank Pekao</strong></td><td data-label="Identyfikator banku">1240</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Bank Pocztowy</strong></td><td data-label="Identyfikator banku">1320</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>BOŚ Bank</strong></td><td data-label="Identyfikator banku">1540</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>SGB Bank</strong></td><td data-label="Identyfikator banku">1610</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Plus Bank</strong></td><td data-label="Identyfikator banku">1680</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Nest Bank</strong></td><td data-label="Identyfikator banku">1870</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Bank BPS</strong></td><td data-label="Identyfikator banku">1930</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Credit Agricole</strong></td><td data-label="Identyfikator banku">1940</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>BNP Paribas</strong></td><td data-label="Identyfikator banku">2030</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Toyota Bank</strong></td><td data-label="Identyfikator banku">2160</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Alior Bank</strong></td><td data-label="Identyfikator banku">2490</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Volkswagen Bank</strong></td><td data-label="Identyfikator banku">2770</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-              <tr><td data-label="Bank"><strong>Bank Nowy</strong></td><td data-label="Identyfikator banku">2870</td><td data-label="Uwagi">Dodany do rozpoznawania po numerze konta. Sesje wymagają weryfikacji.</td></tr>
-              <tr><td data-label="Bank"><strong>VeloBank</strong></td><td data-label="Identyfikator banku">2930</td><td data-label="Uwagi">Obsługiwany w kalkulatorze przelewów.</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="wide-card">
-          <div>
-            <h3>Przydatne strony</h3>
-            <p>Porównaj konta, sprawdź poradniki albo napisz do nas, jeśli widzisz brak w bazie prefiksów.</p>
-          </div>
-          <div class="hero-actions">
-            <a href="/rankingi/" class="btn secondary">Rankingi</a>
-            <a href="/rankingi/konta-osobiste/" class="btn secondary">Konta osobiste</a>
-            <a href="/rankingi/konta-firmowe/" class="btn secondary">Konta firmowe</a>
-            <a href="/poradniki/" class="btn secondary">Poradniki</a>
-            <a href="/kontakt/" class="btn secondary">Kontakt</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">FAQ</p>
-          <h2>Najczęstsze pytania</h2>
-        </div>
-        <div class="faq-list">
-          <details><summary>Czy można sprawdzić bank po numerze konta?</summary><p>Tak. W polskim numerze rachunku znajduje się numer rozliczeniowy, który pomaga rozpoznać bank albo instytucję.</p></details>
-          <details><summary>Czy można sprawdzić właściciela konta po numerze rachunku?</summary><p>Nie. Po numerze konta nie pokazujemy właściciela rachunku. Narzędzie służy tylko do rozpoznania banku.</p></details>
-          <details><summary>Czy numer konta jest zapisywany?</summary><p>Nie. Numer konta jest sprawdzany lokalnie w przeglądarce i nie jest wysyłany na serwer.</p></details>
-          <details><summary>Czy narzędzie działa dla numerów IBAN?</summary><p>Tak, jeśli jest to polski IBAN zaczynający się od PL i zawierający 26 cyfr numeru NRB.</p></details>
-          <details><summary>Czy narzędzie działa dla zagranicznych kont?</summary><p>Nie. Narzędzie skupia się na polskich numerach rachunków NRB i IBAN PL.</p></details>
-          <details><summary>Co to jest NRB?</summary><p>NRB to polski numer rachunku bankowego składający się z 26 cyfr.</p></details>
-          <details><summary>Co to jest IBAN?</summary><p>IBAN to międzynarodowy format numeru rachunku. Polski IBAN zaczyna się od PL.</p></details>
-          <details><summary>Co oznacza numer rozliczeniowy banku?</summary><p>To część numeru rachunku, która pomaga wskazać bank lub instytucję prowadzącą rachunek.</p></details>
-          <details><summary>Czy poprawny numer konta oznacza, że konto istnieje?</summary><p>Nie. Poprawna suma kontrolna oznacza tylko, że numer ma poprawną strukturę. Nie potwierdza istnienia rachunku.</p></details>
-          <details><summary>Czy mogę sprawdzić, kiedy dojdzie przelew?</summary><p>Tak, do orientacyjnego sprawdzenia czasu standardowego przelewu możesz użyć narzędzia „Kiedy dojdzie przelew?”.</p></details>
-          <details><summary>Dlaczego bank nie został rozpoznany?</summary><p>Prefiksu może nie być jeszcze w naszej bazie albo numer może należeć do instytucji, której nie obsługujemy.</p></details>
-          <details><summary>Czy Revolut i ZEN da się rozpoznać po numerze konta?</summary><p>Czasem rachunek może wskazywać instytucję obsługującą płatność, ale wynik trzeba traktować ostrożnie. Fintechy nie zawsze działają jak klasyczny bank.</p></details>
-          <details><summary>Czy rozpoznanie banku oznacza bezpieczny przelew?</summary><p>Nie. Rozpoznanie banku jest tylko informacją techniczną. Nie potwierdza właściciela rachunku, uczciwości odbiorcy ani tego, że przelew na pewno dotrze.</p></details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
+<footer class="site-footer">
   <div class="container footer-inner">
-    <div><h2>Wybieram Finanse</h2><p>Proste rankingi, poradniki i porównania finansowe.</p></div>
-    <div><h3>Rankingi</h3><div class="footer-links"><a href="/rankingi/konta-osobiste/">Konta osobiste</a><a href="/rankingi/konta-firmowe/">Konta firmowe</a><a href="/rankingi/konta-firmowe/konto-firmowe-dla-spolki/">Konto firmowe dla spółki</a><a href="/rankingi/konta-firmowe/revolut-business/">Revolut Business</a></div></div>
-    <div><h3>Dla firm</h3><div class="footer-links"><a href="/dla-firm/">Finanse dla firm</a><a href="/rankingi/konta-firmowe/">Konta firmowe dla JDG</a><a href="/rankingi/konta-firmowe/konto-firmowe-dla-spolki/">Konto firmowe dla spółki</a><a href="/rankingi/konta-firmowe/zalozenie-firmy-z-kontem/">Założenie firmy z kontem</a></div></div>
-    <div><h3>Narzędzia</h3><div class="footer-links"><a href="/narzedzia/kiedy-przelew/">Kiedy dojdzie przelew?</a><a href="/narzedzia/sesje-elixir/">Sesje Elixir banków</a><a href="/narzedzia/jaki-to-bank/">Jaki to bank po numerze konta?</a><a href="/narzedzia/kalkulator-premii-bankowej/">Kalkulator premii bankowej</a><a href="/narzedzia/kalkulator-kosztu-konta-osobistego/">Kalkulator kosztu konta osobistego</a><a href="/narzedzia/kalendarz-swiadczen/">Kalendarz świadczeń</a><a href="/narzedzia/kalkulator-budzetu-domowego/">Kalkulator budżetu domowego</a></div></div>
-    <div><h3>Świadczenia</h3><div class="footer-links"><a href="/swiadczenia/800-plus/">800 plus</a><a href="/swiadczenia/dobry-start-300-plus/">Dobry Start 300 plus</a><a href="/swiadczenia/zasilek-rodzinny/">Zasiłek rodzinny</a><a href="/swiadczenia/aktywny-rodzic/">Aktywny Rodzic</a></div></div>
-    <div><h3>Informacje</h3><div class="footer-links"><a href="/o-nas/">O nas</a><a href="/kontakt/">Kontakt</a><a href="/informacja-o-afiliacji/">Informacja o afiliacji</a><a href="/polityka-prywatnosci/">Polityka prywatności</a><a href="/cookies/">Cookies</a><a href="#" class="privacy-settings-link">Ustawienia prywatności</a></div></div>
+    <div><h2>Wybieram Finanse</h2><p>Darmowe narzędzia i karty do druku, które pomagają ogarnąć domowe pieniądze.</p></div>
+    <div><h3>Budżet</h3><div class="footer-links"><a href="/">Koperty na wypłatę</a><a href="/narzedzia/">Kalkulatory</a><a href="/do-pobrania/">Do druku</a><a href="/poradniki/">Poradniki</a></div></div>
+    <div><h3>Strona</h3><div class="footer-links"><a href="/o-nas/">O stronie</a><a href="/kontakt/">Kontakt</a><a href="/konta-bankowe/">Konta bankowe (linki partnerskie)</a><a href="/informacja-o-afiliacji/">Informacja o afiliacji</a></div></div>
+    <div><h3>Prywatność</h3><div class="footer-links"><a href="/polityka-prywatnosci/">Polityka prywatności</a><a href="/cookies/">Cookies</a><a href="#" class="privacy-settings-link">Ustawienia prywatności</a></div></div>
   </div>
-  <div class="container footer-bottom"><span>© 2026 Wybieram Finanse</span><span>Treści mają charakter informacyjny.</span></div>
+  <div class="container footer-bottom"><span>© 2026 Wybieram Finanse</span><span>Treści mają charakter informacyjny i nie są poradą finansową.</span></div>
 </footer>
-
-  <script src="/assets/js/bank-prefixes.js"></script>
-  <script>
+<script defer src="/assets/js/bank-prefixes.js"></script>
+<script>
     (function () {
       var popularPrefixes = ["1020", "1030", "1050", "1090", "1140", "1160", "1240", "1320", "1540", "1610", "1680", "1870", "1930", "1940", "2030", "2160", "2490", "2770", "2870", "2930"];
 
@@ -330,10 +238,9 @@
         document.getElementById(id).textContent = value;
       }
 
-      function showResult(status, statusClass, bank, prefix, clearing, message, transferSupported) {
+      function showResult(status, statusClass, bank, prefix, clearing, message) {
         var box = document.getElementById("bank-lookup-result");
         var badge = document.getElementById("lookup-status");
-        var transferLink = document.getElementById("lookup-transfer-link");
         box.hidden = false;
         badge.textContent = status;
         badge.className = "status-badge " + statusClass;
@@ -342,7 +249,6 @@
         setText("lookup-clearing", clearing || "-");
         setText("lookup-status-text", status);
         setText("lookup-message", message);
-        transferLink.hidden = !transferSupported;
       }
 
       function renderPopularPrefixes() {
@@ -355,18 +261,14 @@
           var row = document.createElement("tr");
           var bankCell = document.createElement("td");
           var prefixCell = document.createElement("td");
-          var noteCell = document.createElement("td");
           var strong = document.createElement("strong");
           bankCell.setAttribute("data-label", "Bank");
           prefixCell.setAttribute("data-label", "Identyfikator banku");
-          noteCell.setAttribute("data-label", "Uwagi");
           strong.textContent = bank.name;
           bankCell.appendChild(strong);
           prefixCell.textContent = prefix;
-          noteCell.textContent = bank.supportedInCalculator ? "Obsługiwany w kalkulatorze przelewów." : "Tylko rozpoznawanie banku po numerze konta.";
           row.appendChild(bankCell);
           row.appendChild(prefixCell);
-          row.appendChild(noteCell);
           body.appendChild(row);
         });
       }
@@ -379,26 +281,23 @@
         var nrb = utils.extractPolishNrb(input);
 
         if (!normalized || normalized.length < 26 || (normalized.startsWith("PL") && normalized.length < 28)) {
-          showResult("Do uzupełnienia", "status-unknown", "-", "-", "-", "Wpisz pełny numer konta w formacie NRB albo IBAN PL.", false);
+          showResult("Do uzupełnienia", "status-unknown", "-", "-", "-", "Wpisz pełny numer konta w formacie NRB albo IBAN PL.");
           return;
         }
 
         if (!/^\d{26}$/.test(nrb) || !utils.isValidPolishNrb(input)) {
-          showResult("Numer niepoprawny", "status-check", "-", "-", "-", "Numer konta wygląda na niepoprawny. Sprawdź, czy ma 26 cyfr albo format PL + 26 cyfr.", false);
+          showResult("Numer niepoprawny", "status-check", "-", "-", "-", "Numer konta wygląda na niepoprawny. Sprawdź, czy ma 26 cyfr albo format PL + 26 cyfr.");
           return;
         }
 
         var info = utils.identifyBank(input);
         if (!info.bankName) {
-          showResult("Nie rozpoznano banku", "status-unknown", "-", info.prefix || "-", info.clearingNumber || "-", "Numer konta wygląda poprawnie, ale nie rozpoznaliśmy banku albo nie ma go jeszcze w naszej bazie.", false);
+          showResult("Nie rozpoznano banku", "status-unknown", "-", info.prefix || "-", info.clearingNumber || "-", "Numer konta wygląda poprawnie, ale nie rozpoznaliśmy banku albo nie ma go jeszcze w naszej bazie.");
           return;
         }
 
         var message = "Rozpoznano bank lub instytucję po numerze rozliczeniowym rachunku.";
-        if (info.supportedInCalculator) {
-          message += " Ten bank jest obsługiwany także w kalkulatorze „Kiedy dojdzie przelew?”.";
-        }
-        showResult("Bank rozpoznany", "status-today", info.bankName, info.prefix, info.clearingNumber, message, info.supportedInCalculator);
+        showResult("Bank rozpoznany", "status-today", info.bankName, info.prefix, info.clearingNumber, message);
       }
 
       document.addEventListener("DOMContentLoaded", function () {
@@ -407,48 +306,119 @@
       });
     })();
   </script>
-  <script>
-    window.googlefc = window.googlefc || {};
-    window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-
-    window.googlefc.callbackQueue.push({
-      'CONSENT_API_READY': function () {
-        var privacyLinks = document.querySelectorAll('.privacy-settings-link');
-
-        privacyLinks.forEach(function (link) {
-          link.addEventListener('click', function (event) {
-            event.preventDefault();
-
-            if (window.googlefc && typeof window.googlefc.showRevocationMessage === 'function') {
-              window.googlefc.showRevocationMessage();
-            }
-          });
-        });
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czy można sprawdzić bank po numerze konta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. W polskim numerze rachunku znajduje się numer rozliczeniowy, który pomaga rozpoznać bank albo instytucję."
       }
-    });
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type":"Question","name":"Czy można sprawdzić bank po numerze konta?","acceptedAnswer":{"@type":"Answer","text":"Tak. W polskim numerze rachunku znajduje się numer rozliczeniowy, który pomaga rozpoznać bank albo instytucję."}},
-      {"@type":"Question","name":"Czy można sprawdzić właściciela konta po numerze rachunku?","acceptedAnswer":{"@type":"Answer","text":"Nie. Po numerze konta nie pokazujemy właściciela rachunku. Narzędzie służy tylko do rozpoznania banku."}},
-      {"@type":"Question","name":"Czy numer konta jest zapisywany?","acceptedAnswer":{"@type":"Answer","text":"Nie. Numer konta jest sprawdzany lokalnie w przeglądarce i nie jest wysyłany na serwer."}},
-      {"@type":"Question","name":"Czy narzędzie działa dla numerów IBAN?","acceptedAnswer":{"@type":"Answer","text":"Tak, jeśli jest to polski IBAN zaczynający się od PL i zawierający 26 cyfr numeru NRB."}},
-      {"@type":"Question","name":"Czy narzędzie działa dla zagranicznych kont?","acceptedAnswer":{"@type":"Answer","text":"Nie. Narzędzie skupia się na polskich numerach rachunków NRB i IBAN PL."}},
-      {"@type":"Question","name":"Co to jest NRB?","acceptedAnswer":{"@type":"Answer","text":"NRB to polski numer rachunku bankowego składający się z 26 cyfr."}},
-      {"@type":"Question","name":"Co to jest IBAN?","acceptedAnswer":{"@type":"Answer","text":"IBAN to międzynarodowy format numeru rachunku. Polski IBAN zaczyna się od PL."}},
-      {"@type":"Question","name":"Co oznacza numer rozliczeniowy banku?","acceptedAnswer":{"@type":"Answer","text":"To część numeru rachunku, która pomaga wskazać bank lub instytucję prowadzącą rachunek."}},
-      {"@type":"Question","name":"Czy poprawny numer konta oznacza, że konto istnieje?","acceptedAnswer":{"@type":"Answer","text":"Nie. Poprawna suma kontrolna oznacza tylko, że numer ma poprawną strukturę. Nie potwierdza istnienia rachunku."}},
-      {"@type":"Question","name":"Czy mogę sprawdzić, kiedy dojdzie przelew?","acceptedAnswer":{"@type":"Answer","text":"Tak, do orientacyjnego sprawdzenia czasu standardowego przelewu możesz użyć narzędzia „Kiedy dojdzie przelew?”."}},
-      {"@type":"Question","name":"Dlaczego bank nie został rozpoznany?","acceptedAnswer":{"@type":"Answer","text":"Prefiksu może nie być jeszcze w naszej bazie albo numer może należeć do instytucji, której nie obsługujemy."}},
-      {"@type":"Question","name":"Czy Revolut i ZEN da się rozpoznać po numerze konta?","acceptedAnswer":{"@type":"Answer","text":"Czasem rachunek może wskazywać instytucję obsługującą płatność, ale wynik trzeba traktować ostrożnie. Fintechy nie zawsze działają jak klasyczny bank."}},
-      {"@type":"Question","name":"Czy rozpoznanie banku oznacza bezpieczny przelew?","acceptedAnswer":{"@type":"Answer","text":"Nie. Rozpoznanie banku jest tylko informacją techniczną. Nie potwierdza właściciela rachunku, uczciwości odbiorcy ani tego, że przelew na pewno dotrze."}}
-    ]
-  }
-  </script>
-  <script src="/assets/js/cookie-consent.js"></script>
-  <script>window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || []; window.googlefc.callbackQueue.push({'CONSENT_API_READY': function () { document.querySelectorAll('.privacy-settings-link').forEach(function (link) { link.addEventListener('click', function (event) { event.preventDefault(); if (window.googlefc && typeof window.googlefc.showRevocationMessage === 'function') { window.googlefc.showRevocationMessage(); } }); }); }});</script></body>
+    },
+    {
+      "@type": "Question",
+      "name": "Czy można sprawdzić właściciela konta po numerze rachunku?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Po numerze konta nie pokazujemy właściciela rachunku. Narzędzie służy tylko do rozpoznania banku."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy numer konta jest zapisywany?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Numer konta jest sprawdzany lokalnie w przeglądarce i nie jest wysyłany na serwer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy narzędzie działa dla numerów IBAN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, jeśli jest to polski IBAN zaczynający się od PL i zawierający 26 cyfr numeru NRB."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy narzędzie działa dla zagranicznych kont?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Narzędzie skupia się na polskich numerach rachunków NRB i IBAN PL."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co to jest NRB?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NRB to polski numer rachunku bankowego składający się z 26 cyfr."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co to jest IBAN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IBAN to międzynarodowy format numeru rachunku. Polski IBAN zaczyna się od PL."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co oznacza numer rozliczeniowy banku?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To część numeru rachunku, która pomaga wskazać bank lub instytucję prowadzącą rachunek."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy poprawny numer konta oznacza, że konto istnieje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Poprawna suma kontrolna oznacza tylko, że numer ma poprawną strukturę. Nie potwierdza istnienia rachunku."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy mogę sprawdzić, kiedy dojdzie przelew?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Narzędzie rozpoznaje tylko bank. Godziny przelewów sprawdź na stronach obu banków."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dlaczego bank nie został rozpoznany?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prefiksu może nie być jeszcze w naszej bazie albo numer może należeć do instytucji, której nie obsługujemy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy Revolut i ZEN da się rozpoznać po numerze konta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Czasem rachunek może wskazywać instytucję obsługującą płatność, ale wynik trzeba traktować ostrożnie. Fintechy nie zawsze działają jak klasyczny bank."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy rozpoznanie banku oznacza bezpieczny przelew?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Rozpoznanie banku jest tylko informacją techniczną. Nie potwierdza właściciela rachunku, uczciwości odbiorcy ani tego, że przelew na pewno dotrze."
+      }
+    }
+  ]
+}
+</script>
+<script src="/assets/js/cookie-consent.js"></script>
+<script>window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || []; window.googlefc.callbackQueue.push({'CONSENT_API_READY': function () { document.querySelectorAll('.privacy-settings-link').forEach(function (link) { link.addEventListener('click', function (event) { event.preventDefault(); if (window.googlefc && typeof window.googlefc.showRevocationMessage === 'function') { window.googlefc.showRevocationMessage(); } }); }); }});</script>
+</body>
 </html>
-

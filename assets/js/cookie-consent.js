@@ -70,9 +70,7 @@
     banner.setAttribute('aria-label', 'Informacja o cookies');
     banner.innerHTML = ''
       + '<div class="cookie-banner__copy">'
-      + '<p class="cookie-banner__label">Cookies</p>'
-      + '<p>Używamy plików cookies niezbędnych do działania strony. Za Twoją zgodą uruchomimy Google Analytics, żeby lepiej rozumieć ruch i poprawiać treści. Szczegóły znajdziesz w polityce cookies.</p>'
-      + '<a class="cookie-banner__link" href="/cookies/">Przeczytaj politykę cookies</a>'
+      + '<p>Używamy niezbędnych cookies. Za Twoją zgodą włączymy też Google Analytics, żeby wiedzieć, co się przydaje. <a class="cookie-banner__link" href="/cookies/">Polityka cookies</a></p>'
       + '</div>';
 
     var actions = document.createElement('div');

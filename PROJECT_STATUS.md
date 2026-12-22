@@ -1,4 +1,17 @@
-﻿# Wybieram Finanse — status projektu
+# Wybieram Finanse — status projektu
+
+## Stan od 22.12.2026: budżet domowy zamiast portalu afiliacyjnego
+
+- strona główna to koperty na wypłatę, z zapisem w przeglądarce i wydrukiem,
+- nowe: `/do-pobrania/` (3 karty PDF), `/narzedzia/cel-oszczedzania/`, `/narzedzia/poduszka-finansowa/`, poradniki o budżecie, metodzie kopertowej i zasadzie 50/30/20,
+- usunięte: świadczenia, długi, dla firm, kredyty, rankingi, kalkulator komorniczy, kalkulator premii, kalendarz świadczeń, sesje banków i kalkulator czasu przelewu (godziny były w większości niezweryfikowane),
+- linki partnerskie tylko na `/konta-bankowe/`,
+- przekierowania w `_redirects`, reszta usuniętych adresów zwraca stronę 404,
+- nowy wygląd, własne fonty, nowe logo.
+
+Do sprawdzenia: czy linki partnerskie nadal działają, czy skrzynka kontakt@wybieramfinanse.pl odbiera pocztę.
+
+Poniżej historia sprzed zmiany kierunku.
 
 ## Cel projektu
 

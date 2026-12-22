@@ -1,0 +1,9 @@
+# Działy usunięte 22.12.2026. Przekierowania tylko tam, gdzie jest równoważna strona, reszta zwraca 404.
+/rankingi/* /konta-bankowe/ 301
+/poradniki/revolut/* /konta-bankowe/ 301
+/kredyty/* /narzedzia/kalkulator-raty-kredytu/ 301
+/poradniki/gdzie-odkladac-800-plus/* /narzedzia/cel-oszczedzania/ 301
+/narzedzia/kalkulator-premii-bankowej/* /narzedzia/kalkulator-kosztu-konta-osobistego/ 301
+/narzedzia/kiedy-przelew/* /poradniki/co-to-jest-sesja-elixir/ 301
+/narzedzia/sesje-elixir/* /poradniki/co-to-jest-sesja-elixir/ 301
+/jak-tworzymy-tresci/* /o-nas/ 301

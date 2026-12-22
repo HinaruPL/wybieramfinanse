@@ -2,36 +2,25 @@
 
 ## Cel projektu
 
-Budujemy polski portal afiliacyjny finansowy pod domeną:
+Strona https://wybieramfinanse.pl to darmowe narzędzia i karty do druku do domowego budżetu (zmiana kierunku: 22.12.2026).
 
-https://wybieramfinanse.pl
+Afiliacja jest tylko dodatkiem. Linki partnerskie są wyłącznie na `/konta-bankowe/`, do której prowadzi link w stopce.
 
-Strona ma zarabiać głównie na afiliacji finansowej oraz dodatkowo na Google AdSense.
-
-Główne tematy:
-- konta osobiste,
-- konta firmowe,
-- pożyczki,
-- kredyty,
-- karty,
-- ubezpieczenia,
-- świadczenia rodzinne,
-- poradniki finansowe,
-- budżet domowy.
+Nie dodajemy treści, które często się zmieniają albo mogą komuś zaszkodzić, gdy są nieaktualne: zasiłki, komornik i długi, podatki, zakładanie firmy, rankingi i promocje banków, godziny sesji banków.
 
 ## Technologia
 
 Projekt jest statyczną stroną HTML/CSS.
 
 Hosting:
-- Cloudflare Pages
+- Cloudflare Workers (statyczne pliki)
 
 Repozytorium:
 - GitHub: wybieramfinanse
 
 Brak frameworka.
 Brak build command.
-Cloudflare Pages publikuje stronę po commitach do main.
+Cloudflare Workers publikuje stronę po commitach do main.
 
 ## Ważne pliki
 
@@ -41,8 +30,11 @@ Cloudflare Pages publikuje stronę po commitach do main.
 - sitemap.xml
 - ads.txt
 - PROJECT_STATUS.md — aktualny status projektu
-- /rankingi/konta-osobiste/index.html — ranking kont osobistych
-- /swiadczenia/800-plus/index.html — artykuł o 800 plus
+- assets/js/koperty.js — koperty na stronie głównej
+- assets/js/oszczedzanie.js — cel oszczędzania i poduszka finansowa
+- do-pobrania/ — karty PDF i ich miniatury
+- konta-bankowe/index.html — jedyna strona z linkami afiliacyjnymi
+- _redirects — przekierowania po usuniętych działach
 
 ## AdSense
 
@@ -72,7 +64,7 @@ Nie instalować drugiego CMP bez świadomej decyzji.
 
 - Projekt Wybieram Finanse używa Google Analytics 4.
 - Measurement ID: G-QWY5T45BG6.
-- Przy każdym nowym pliku HTML należy dodać tag GA4 bezpośrednio po <head>.
+- GA4 ładuje wyłącznie /assets/js/cookie-consent.js, dopiero po zgodzie. Nie dodawać tagu GA4 w <head>.
 - Nie wolno dodawać więcej niż jednego tagu Google Analytics na stronie.
 
 ## Styl treści
@@ -95,67 +87,18 @@ Struktura artykułów:
 - szczegóły,
 - FAQ,
 - linki do oficjalnych źródeł,
-- delikatne linkowanie wewnętrzne do rankingów.
+- linkowanie do pasujących narzędzi i kart do druku.
 
 ## Afiliacja
 
-Na stronach rankingowych używamy linków afiliacyjnych z atrybutami:
+Linki afiliacyjne mają atrybuty rel="sponsored nofollow" i target="_blank" oraz widoczne oznaczenie „Reklama".
 
-rel="sponsored nofollow"
-target="_blank"
+Nie podajemy przy nich opłat, premii ani oprocentowania i nie opisujemy naszej prowizji. Banki wymieniamy alfabetycznie, bez rankingu.
 
-Nie opisujemy warunków naszej prowizji.
-Opisujemy warunki z perspektywy użytkownika:
-- co może zyskać,
-- jakie opłaty sprawdzić,
-- jakie warunki promocji sprawdzić,
-- dla kogo oferta może mieć sens.
+## Wygląd
 
-## Aktualny ranking kont osobistych
-
-Strona:
-/rankingi/konta-osobiste/
-
-Ranking ma 12 kont:
-
-1. mBank eKonto do usług
-2. BNP Paribas Konto Otwarte na Ciebie
-3. Erste / Santander Konto Smart
-4. PKO Konto za Zero
-5. Bank Millennium Konto 360°
-6. VeloBank VeloKonto
-7. Credit Agricole Konto dla Ciebie
-8. Alior Konto Plus
-9. Nest Konto
-10. Bank Pekao Konto Przekorzystne
-11. Bank Pocztowy Konto w Porządku
-12. UniCredit Konto Osobiste
-
-## Logotypy banków
-
-Pliki logo w /assets/logos/:
-
-- UniCredit.jpg
-- bank_pocztowy.jpg
-- bnp.jpg
-- erste.png
-- mbank.jpg
-- nest.png
-- pekao.jpg
-- pko.webp
-
-Brakujące logo są zastąpione tekstowymi badge’ami:
-- Credit Agricole
-- Millennium
-- VeloBank
-- Alior Bank
-
-Nie dodawać przypadkowych logo z Google Grafika.
-Logo brać tylko z:
-- panelu afiliacyjnego,
-- oficjalnego press kitu,
-- oficjalnej strony banku,
-- oficjalnej sekcji brand/media.
+- Fonty Gabarito i Lato są w assets/fonts (licencja OFL), nie ładujemy ich z Google.
+- Kolory kopert pochodzą z polskich banknotów, zmienne są na końcu style.css.
 
 ## SEO
 
