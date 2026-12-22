@@ -9,7 +9,7 @@
 - przekierowania w `_redirects`, reszta usuniętych adresów zwraca stronę 404,
 - nowy wygląd, własne fonty, nowe logo.
 
-Do sprawdzenia: czy linki partnerskie nadal działają, czy skrzynka kontakt@wybieramfinanse.pl odbiera pocztę.
+Do sprawdzenia: czy linki partnerskie nadal działają. Adres kontaktowy: wybieramfinanse@gmail.com (skrzynki w domenie nie ma).
 
 Poniżej historia sprzed zmiany kierunku.
 
